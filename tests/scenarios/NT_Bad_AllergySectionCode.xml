@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <templateId root="2.16.840.1.113883.10.20.22.1.1"/>
+  <code code="34133-9" codeSystem="2.16.840.1.113883.6.1"/>
+  <effectiveTime value="20240101"/>
+  <recordTarget><patientRole><patient><name><given>X</given><family>Y</family></name><administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1"/></patient></patientRole></recordTarget>
+  
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <!-- Allergy Section Template ID -->
+          <templateId root="2.16.840.1.113883.10.20.22.2.6.1"/>
+          <!-- BAD CODE (A)(1)(ii) -->
+          <code code="99999-9" codeSystem="2.16.840.1.113883.6.1"/>
+          <title>Allergies</title>
+          <text>Empty</text>
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>

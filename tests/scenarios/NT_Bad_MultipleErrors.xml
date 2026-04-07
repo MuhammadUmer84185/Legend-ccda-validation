@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- INVALID TEMPLATE ID (A)(1)(i) -->
+  <templateId root="2.16.840.1.113883.10.20.22.1.999"/> <!-- Wrong Root -->
+  
+  <!-- BAD DOC CODE (A)(1)(ii) -->
+  <code>34133-9</code> <!-- Missing CodeSystem (2.16.840.1.113883.6.1) -->
+
+  <effectiveTime value="20240101120000+0500"/>
+
+  <patientRole>
+    <patient>
+      <name>
+        <family>Smith</family>
+        <!-- MISSING GIVEN NAME (A)(1)(ii) -->
+      </name>
+      <!-- BAD GENDER CODE SYSTEM (A)(1)(ii) -->
+      <administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.999.9"/> 
+    </patient>
+  </patientRole>
+</ClinicalDocument>

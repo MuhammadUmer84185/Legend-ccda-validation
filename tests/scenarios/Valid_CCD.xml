@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClinicalDocument xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- Valid CCD Template ID (A)(1)(i) -->
+  <templateId root="2.16.840.1.113883.10.20.22.1.1"/>
+  
+  <!-- Valid Doc Code (LOINC 34133-9) (A)(1)(ii) -->
+  <code code="34133-9" codeSystem="2.16.840.1.113883.6.1" displayName="Summarization of Episode Note"/>
+
+  <!-- Valid Doc Effective Time (A)(1)(ii) -->
+  <effectiveTime value="20240101120000+0500"/>
+
+  <recordTarget>
+    <patientRole>
+      <patient>
+        <name>
+          <given>John</given>
+          <family>Doe</family>
+        </name>
+        <!-- Valid Gender (A)(1)(ii) -->
+        <administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1" displayName="Male"/>
+        <birthTime value="19800101"/>
+        <!-- Valid Ethnicity (A)(1)(ii) -->
+        <ethnicGroupCode code="2186-5" codeSystem="2.16.840.1.113883.6.238" displayName="Not Hispanic or Latino"/>
+      </patient>
+    </patientRole>
+  </recordTarget>
+</ClinicalDocument>

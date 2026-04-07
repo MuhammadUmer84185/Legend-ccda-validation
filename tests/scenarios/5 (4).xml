@@ -1,0 +1,1956 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="CDA.xsl"?>
+<ClinicalDocument xmlns="urn:hl7-org:v3"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:voc="urn:hl7-org:v3/voc"
+  xmlns:sdtc="urn:hl7-org:sdtc">
+  <realmCode code="US"/>
+  <typeId root="2.16.840.1.113883.1.3" extension="POCD_HD000040"/>
+
+  <templateId root="2.16.840.1.113883.10.20.22.1.1" extension="2023-05-01"/>
+  <templateId root="2.16.840.1.113883.10.20.22.1.1"/>
+  <templateId root="2.16.840.1.113883.10.20.22.1.1" extension="2015-08-01"/>
+  <templateId root="2.16.840.1.113883.10.20.22.1.1"/>
+
+  <templateId root="2.16.840.1.113883.10.20.22.1.2" extension="2015-08-01"/>
+  <templateId root="2.16.840.1.113883.10.20.22.1.2"/>
+
+  <id root="id-Composition-ccda-composition-642e92efb79421734881b53e1e1b18b6"/>
+  <code code="34133-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Summarization of Episode Note"/>
+  <title>Continuity of Care Document (CCD)</title>
+  <effectiveTime value="20260403" />
+  <confidentialityCode code="N" codeSystem="2.16.840.1.113883.1.11.16926" codeSystemName="BasicConfidentialityKind" />
+  <languageCode code="en-US" />
+  <recordTarget>
+    <patientRole>
+      <id root="id-Patient-642e92efb79421734881b53e1e1b18b6" />
+      <addr use="HP">
+        <streetAddressLine>1357, Amber Dr</streetAddressLine>
+        <city>Beaverton</city>
+        <state>OR</state>
+        <postalCode>97006</postalCode>
+      </addr>
+      <telecom use="MC" value="tel:+1(555)-777-1234" />
+      <telecom use="HP" value="tel:+1(555)-723-1544" />
+      <patient>
+        <name use="L">
+          <family>Newman</family>
+          <given>Alice</given>
+          <given>Jones</given>
+        </name>
+        <name use="L">
+          <family>Newman</family>
+          <given>Alicia</given>
+          <given>Jones</given>
+        </name>
+        <administrativeGenderCode code="F" displayName="Female" codeSystem="2.16.840.1.113883.5.1" codeSystemName="AdministrativeGender" />
+        <birthTime value="19700501" />
+        <raceCode code="2106-3" displayName="White" codeSystem="2.16.840.1.113883.6.238" codeSystemName="CDC Race and Ethnicity" />
+        <sdtc:raceCode code="2108-9" displayName="European" codeSystem="2.16.840.1.113883.6.238" codeSystemName="CDC Race and Ethnicity" />
+        <ethnicGroupCode code="2186-5" displayName="Not Hispanic or Latino" codeSystem="2.16.840.1.113883.6.238" codeSystemName="CDC Race and Ethnicity" />
+        <languageCommunication>
+          <languageCode code="en" />
+        </languageCommunication>
+      </patient>
+    </patientRole>
+  </recordTarget>
+  <author>
+    <templateId root="2.16.840.1.113883.10.20.22.4.119" />
+    <time value="20150622" />
+    <assignedAuthor>
+      <id root="id-Organization-b8c37e33defde51cf91e1e03e51657da" />
+      <addr nullFlavor="UNK" />
+      <telecom nullFlavor="UNK" />
+      <assignedAuthoringDevice>
+        <manufacturerModelName>Medplum</manufacturerModelName>
+        <softwareName>Medplum</softwareName>
+      </assignedAuthoringDevice>
+      <representedOrganization>
+        <name>Neighborhood Physicians Practice</name>
+      </representedOrganization>
+    </assignedAuthor>
+  </author>
+  <custodian>
+    <assignedCustodian>
+      <representedCustodianOrganization>
+        <id root="id-Organization-b8c37e33defde51cf91e1e03e51657da" />
+        <name>Neighborhood Physicians Practice</name>
+        <telecom nullFlavor="UNK" />
+        <addr nullFlavor="UNK" />
+      </representedCustodianOrganization>
+    </assignedCustodian>
+  </custodian>
+  <participant typeCode="IND">
+    <templateId root="2.16.840.1.113883.10.20.22.5.8" extension="2023-05-01" />
+    <associatedEntity classCode="PRS">
+      <id root="id-RelatedPerson-be21ef86-e563-44e2-8016-e67f1e6ac649" />
+      <code code="GRPRN" displayName="grandparent" codeSystem="2.16.840.1.113883.5.111" codeSystemName="Role Code" />
+      <addr>
+        <streetAddressLine>1357, Amber Dr</streetAddressLine>
+        <city>Beaverton</city>
+        <state>OR</state>
+        <postalCode>97006</postalCode>
+      </addr>
+      <telecom nullFlavor="UNK" />
+      <associatedPerson>
+        <name>
+          <prefix>Mr</prefix>
+          <family>Holler</family>
+          <given>Rick</given>
+        </name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+  <participant typeCode="IND">
+    <templateId root="2.16.840.1.113883.10.20.22.5.8" extension="2023-05-01" />
+    <associatedEntity classCode="PRS">
+      <id root="id-RelatedPerson-cd20bd02-7ae1-488f-8029-8147aad91bf4" />
+      <code code="SPS" displayName="spouse" codeSystem="2.16.840.1.113883.5.111" codeSystemName="Role Code" />
+      <addr>
+        <streetAddressLine>1357, Amber Dr</streetAddressLine>
+        <city>Beaverton</city>
+        <state>OR</state>
+        <postalCode>97006</postalCode>
+      </addr>
+      <telecom nullFlavor="UNK" />
+      <associatedPerson>
+        <name>
+          <prefix>Mr</prefix>
+          <family>Newman</family>
+          <given>Matthew</given>
+        </name>
+      </associatedPerson>
+    </associatedEntity>
+  </participant>
+
+
+  <!-- REMOVE THE PREVIOUS TWO documentationOf BLOCKS AND INSERT THIS ONE HERE -->
+  <documentationOf>
+    <serviceEvent classCode="PCPR">
+      <id root="2.16.840.1.113883.19.14.7" extension="993721"/>
+      <code code="70342007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="General medical practice"/>
+      <effectiveTime>
+        <low value="20150101"/>
+        <high value="20150622"/>
+      </effectiveTime>
+      <performer typeCode="PRF">
+        <assignedEntity>
+          <id root="2.16.840.1.113883.19.5.1" extension="90210"/>
+          <addr>
+            <streetAddressLine>1234 Provider Road</streetAddressLine>
+            <city>Blue Bell</city>
+            <state>MA</state>
+            <postalCode>02110</postalCode>
+            <country>US</country>
+          </addr>
+          <assignedPerson>
+            <name>
+              <given>Henry</given>
+              <family>Seven</family>
+            </name>
+          </assignedPerson>
+          <representedOrganization>
+            <id root="2.16.840.1.113883.19.5"/>
+            <name>Community Health and Hospitals</name>
+          </representedOrganization>
+        </assignedEntity>
+      </performer>
+    </serviceEvent>
+  </documentationOf>
+
+
+
+
+  <component>
+    <structuredBody>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.6.1" extension="2015-08-01" />
+          <templateId root="2.16.840.1.113883.10.20.22.2.6.1" />
+          <code code="48765-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Allergies and Intolerances</title>
+          <text>
+            <paragraph>Allergies and Intolerances (2 items)</paragraph>
+          </text>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.30" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.30" extension="2015-08-01" />
+              <id root="id-AllergyIntolerance-10210d660db57aaf20ef1e4b95f745df" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20260201194841+0000" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.7" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.7" extension="2014-06-09" />
+                  <id root="id-AllergyIntolerance-10210d660db57aaf20ef1e4b95f745df" />
+                  <code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4" />
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="19800510" />
+                    <high nullFlavor="NI" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="419199007" displayName="Allergy to substance (disorder)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                  <participant typeCode="CSM">
+                    <participantRole classCode="MANU">
+                      <playingEntity classCode="MMAT">
+                        <code code="733" displayName="Ampicillin" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" />
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="MFST" inversionInd="true">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <templateId root="2.16.840.1.113883.10.20.22.4.9" />
+                      <templateId root="2.16.840.1.113883.10.20.22.4.9" extension="2014-06-09" />
+                      <id root="reaction-10210d660db57aaf20ef1e4b95f745df-0" />
+                      <code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4" />
+                      <statusCode code="completed" />
+                      <effectiveTime value="19800510" />
+                      <value xsi:type="CD" code="247472004" displayName="Hives" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                      <entryRelationship typeCode="SUBJ" inversionInd="true">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <templateId root="2.16.840.1.113883.10.20.22.4.8" />
+                          <templateId root="2.16.840.1.113883.10.20.22.4.8" extension="2014-06-09" />
+                          <code code="SEV" codeSystem="2.16.840.1.113883.5.4" codeSystemName="ActCode" />
+                          <statusCode code="completed" />
+                          <value xsi:type="CD" code="6736007" displayName="Moderate" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                        </observation>
+                      </entryRelationship>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.30" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.30" extension="2015-08-01" />
+              <id root="id-AllergyIntolerance-815d73b64a7c90c5de1b8d7a8a79ba0e" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20260201194643+0000" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.7" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.7" extension="2014-06-09" />
+                  <id root="id-AllergyIntolerance-815d73b64a7c90c5de1b8d7a8a79ba0e" />
+                  <code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4" />
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="19800510" />
+                    <high nullFlavor="NI" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="419199007" displayName="Allergy to substance (disorder)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                  <participant typeCode="CSM">
+                    <participantRole classCode="MANU">
+                      <playingEntity classCode="MMAT">
+                        <code code="7980" displayName="Penicillin G" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" />
+                      </playingEntity>
+                    </participantRole>
+                  </participant>
+                  <entryRelationship typeCode="MFST" inversionInd="true">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <templateId root="2.16.840.1.113883.10.20.22.4.9" />
+                      <templateId root="2.16.840.1.113883.10.20.22.4.9" extension="2014-06-09" />
+                      <id root="reaction-815d73b64a7c90c5de1b8d7a8a79ba0e-0" />
+                      <code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4" />
+                      <statusCode code="completed" />
+                      <effectiveTime value="19800510" />
+                      <value xsi:type="CD" code="247472004" displayName="Hives" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                      <entryRelationship typeCode="SUBJ" inversionInd="true">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <templateId root="2.16.840.1.113883.10.20.22.4.8" />
+                          <templateId root="2.16.840.1.113883.10.20.22.4.8" extension="2014-06-09" />
+                          <code code="SEV" codeSystem="2.16.840.1.113883.5.4" codeSystemName="ActCode" />
+                          <statusCode code="completed" />
+                          <value xsi:type="CD" code="6736007" displayName="Moderate" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                        </observation>
+                      </entryRelationship>
+                    </observation>
+                  </entryRelationship>
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.1.1" extension="2014-06-09" />
+          <code code="10160-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Medications</title>
+          <text>
+            <paragraph>Medications (3 items)</paragraph>
+          </text>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" extension="2014-06-09" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" />
+              <id root="id-MedicationRequest-996ce588-713a-472c-9108-b860ab0f0abb" />
+              <statusCode code="active" />
+              <effectiveTime xsi:type="IVL_TS">
+                <low value="20150622" />
+                <high value="20150623" />
+              </effectiveTime>
+              <effectiveTime xsi:type="PIVL_TS" institutionSpecified="true" operator="A">
+                <period value="1" unit="d" />
+              </effectiveTime>
+              <doseQuantity value="300" unit="mg" />
+              <consumable typeCode="CSM">
+                <manufacturedProduct classCode="MANU">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" extension="2014-06-09" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" />
+                  <manufacturedMaterial>
+                    <code code="197446" displayName="carisoprodol 350 MG Oral Tablet" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" />
+                  </manufacturedMaterial>
+                </manufacturedProduct>
+              </consumable>
+              <author>
+                <templateId root="2.16.840.1.113883.10.20.22.4.119" />
+                <time value="20150622" />
+                <assignedAuthor>
+                  <id root="id-Practitioner-a87ff679a2f3e71d9181a67b7542122c" />
+                  <addr use="WP">
+                    <streetAddressLine>2472, Rocky place,</streetAddressLine>
+                    <city>Beaverton</city>
+                    <state>OR</state>
+                    <postalCode>97006</postalCode>
+                  </addr>
+                  <telecom use="MC" value="tel:+1(555)-555-1002" />
+                  <telecom use="WP" value="mailto:wellformed1@ett.healthit.gov" />
+                  <assignedPerson>
+                    <name>
+                      <prefix>DR</prefix>
+                      <family>Davis</family>
+                      <given>Albert</given>
+                    </name>
+                  </assignedPerson>
+                </assignedAuthor>
+              </author>
+            </substanceAdministration>
+          </entry>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" extension="2014-06-09" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" />
+              <id root="id-MedicationRequest-b8727981b7f3d46b51d5b6770632e453" />
+              <statusCode code="completed" />
+              <effectiveTime xsi:type="IVL_TS">
+                <low value="20150622" />
+                <high value="20150630" />
+              </effectiveTime>
+              <effectiveTime xsi:type="PIVL_TS" institutionSpecified="true" operator="A">
+                <period value="1" unit="d" />
+              </effectiveTime>
+              <doseQuantity value="6" unit="1" />
+              <consumable typeCode="CSM">
+                <manufacturedProduct classCode="MANU">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" extension="2014-06-09" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" />
+                  <manufacturedMaterial>
+                    <code code="309090" displayName="ceftriaxone 100 MG/ML Injectable Solution" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" />
+                  </manufacturedMaterial>
+                </manufacturedProduct>
+              </consumable>
+            </substanceAdministration>
+          </entry>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" extension="2014-06-09" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" />
+              <id root="id-MedicationRequest-f91f4d061c663e30e058cb62bd7e4ec5" />
+              <statusCode code="active" />
+              <effectiveTime xsi:type="IVL_TS">
+                <low value="20150622" />
+                <high value="20150622" />
+              </effectiveTime>
+              <doseQuantity value="1" unit="1" />
+              <consumable typeCode="CSM">
+                <manufacturedProduct classCode="MANU">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" extension="2014-06-09" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" />
+                  <manufacturedMaterial>
+                    <code code="209459" displayName="Tylenol 500 MG Oral Tablet" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" />
+                  </manufacturedMaterial>
+                </manufacturedProduct>
+              </consumable>
+            </substanceAdministration>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.2" />
+          <templateId root="2.16.840.1.113883.10.20.22.2.2" extension="2015-08-01" />
+          <templateId root="2.16.840.1.113883.10.20.22.2.2.1" />
+          <templateId root="2.16.840.1.113883.10.20.22.2.2.1" extension="2015-08-01" />
+          <code code="11369-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Immunizations</title>
+          <text>
+            <paragraph>Immunizations (2 items)</paragraph>
+          </text>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN" negationInd="false">
+              <templateId root="2.16.840.1.113883.10.20.22.4.52" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.52" extension="2015-08-01" />
+              <id root="id-Immunization-4ce03d82858cf3f4e22439fc0c01bcc4" />
+              <statusCode code="aborted" />
+              <effectiveTime value="20150622" />
+              <consumable>
+                <manufacturedProduct classCode="MANU">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.54" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.54" extension="2014-06-09" />
+                  <manufacturedMaterial>
+                    <code code="166" displayName="influenza, intradermal, quadrivalent, preservative free" codeSystem="2.16.840.1.113883.12.292" codeSystemName="Vaccine Administered Code Set (CVX)" />
+                  </manufacturedMaterial>
+                  <manufacturerOrganization>
+                    <name>Immuno Inc.</name>
+                  </manufacturerOrganization>
+                </manufacturedProduct>
+              </consumable>
+            </substanceAdministration>
+          </entry>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN" negationInd="false">
+              <templateId root="2.16.840.1.113883.10.20.22.4.52" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.52" extension="2015-08-01" />
+              <id root="id-Immunization-6da52307cb3c02f034d932a17c2c2b33" />
+              <statusCode code="completed" />
+              <effectiveTime value="20120104" />
+              <consumable>
+                <manufacturedProduct classCode="MANU">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.54" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.54" extension="2014-06-09" />
+                  <manufacturedMaterial>
+                    <code code="106" displayName="DTaP, 5 pertussis antigens" codeSystem="2.16.840.1.113883.12.292" codeSystemName="Vaccine Administered Code Set (CVX)" />
+                    <lotNumberText>2</lotNumberText>
+                  </manufacturedMaterial>
+                  <manufacturerOrganization>
+                    <name>Immuno Inc.</name>
+                  </manufacturerOrganization>
+                </manufacturedProduct>
+              </consumable>
+            </substanceAdministration>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.5.1" extension="2015-08-01" />
+          <templateId root="2.16.840.1.113883.10.20.22.2.5.1" />
+          <code code="11450-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Problems</title>
+          <text>
+            <paragraph>Problems (11 items)</paragraph>
+          </text>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-08be6ddd8146632f5de4e61379bed027" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20111231" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="91f607b3-2f37-4796-80c8-8243697febc7" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Condition" />
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20111231" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="236578006" displayName="Chronic rejection of renal transplant (disorder)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-22ee08c24e8e04970bf27e7365949b47" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20061231" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="45a80b7b-d1b0-4e4b-98af-675577f8c2b7" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Condition" />
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20061231" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="83986005" displayName="Severe hypothyroidism (disorder)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-7c9ba1a2d932fba200ca19843fba4136" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20100901" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="2b5869d5-3e7e-4e1c-959d-f97965427f4e" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Condition" />
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20111005" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="59621000" displayName="Essential hypertension (disorder)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-97bf5f61-bb41-4049-8126-8ea56943a362" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20150622" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="e35a3a90-baca-4aa5-adc7-7d720bb50890" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Condition" />
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20150622" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="414025005" displayName="Weight monitoring" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-b4a2cd9d894de1fdaf8d319b563f8d8a" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20060101" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="dcd6d454-b725-4917-936f-f3cdaeb6d326" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Condition" />
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20061231" />
+                    <high value="20070601" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="238131007" displayName="Overweight (finding)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-b66b8c406485c7de80af2a600e2c612d" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20150620" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="ec504fb0-b5f4-4f6e-93a7-2e3df507b1e1" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Condition" />
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20150622" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="386661006" displayName="Fever (finding)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-d1f5a12f-5bc9-4a5c-b887-6a9f285edfb5" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20150622" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="d02c03d6-f084-4d53-b3fa-48fc689f4257" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                  <translation code="75323-6" 
+               codeSystem="2.16.840.1.113883.6.1" 
+               codeSystemName="LOINC" 
+               displayName="Condition"/>
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20150622" />
+                  </effectiveTime>
+                    <value xsi:type="CD" code="386661006" displayName="Fever" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-d98d4bd8-07a9-4a0b-9336-d1ce4cc20a2c" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20150622" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="84a4bc01-aa9d-49a0-b638-3e173a2ba0c2" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Condition" />
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20150622" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="27624003" displayName="Chronic disease" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-d9b1dcb6-785d-4440-8ce1-a63867bad020" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20150622" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="24e6c803-5c76-4e21-8007-a3f2b01a1a76" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Condition" />
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20150622" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="40930008" displayName="Hypothyroidism" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-dce3c676-9eab-4977-9892-5ef5c9adfee4" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20150622" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="126a782a-c997-4705-ad5b-50d3038e335d" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Condition" />
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20150622" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="38341003" displayName="Hypertension" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.3" extension="2015-08-01" />
+              <id root="id-Condition-f89b0b08fed90b41aff9e9901940f36f" />
+              <code code="CONC" codeSystem="2.16.840.1.113883.5.6" />
+              <statusCode code="active" />
+              <effectiveTime>
+                <low value="20150622" />
+              </effectiveTime>
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                  <id root="b779c64d-16ec-4481-a909-3e214a36258e" />
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Condition" />
+                  </code>
+                  <statusCode code="completed" />
+                  <effectiveTime>
+                    <low value="20150622" />
+                  </effectiveTime>
+                  <value xsi:type="CD" code="733423003" displayName="Food insecurity (finding)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.4.1" extension="2015-08-01" />
+          <code code="8716-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Vital Signs</title>
+          <text>
+            <paragraph>Vital Signs (9 items)</paragraph>
+          </text>
+
+
+          <entry typeCode="DRIV">
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <templateId extension="2015-08-01" root="2.16.840.1.113883.10.20.22.4.26" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.26" />
+              <id root="31b73bd0-cffc-4599-902e-dbe54bc56cb4" />
+              <code code="46680005" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Vital signs">
+                <translation code="74728-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Vital signs" />
+              </code>
+              <statusCode code="completed" />
+              <effectiveTime>
+                <low value="20260202" />
+                <high value="20260202" />
+              </effectiveTime>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09" />
+                  <id root="id-Observation-169a21b5-34e8-4d72-b96b-24c9a7be931e" />
+                  <code code="9279-1" displayName="Respiratory Rate" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20260202121500+0000" />
+                  <value xsi:type="PQ" unit="/min" value="18" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09" />
+                  <id root="id-Observation-2ab0eeab-48d6-464a-be6f-aaa9aac94e20" />
+                  <code code="29463-7" displayName="Body Weight" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20260202120200+0000" />
+                  <value xsi:type="PQ" unit="kg" value="88" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09" />
+                  <id root="id-Observation-34eba211-13c6-41d3-99c0-451eb03c2523" />
+                  <code code="8310-5" displayName="Body temperature" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20260202120200+0000" />
+                  <value xsi:type="PQ" unit="Cel" value="38" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09" />
+                  <id root="id-Observation-57eb474c-251a-436b-9103-919b2e8a8ef1" />
+                  <code code="3150-0" displayName="Inhaled Oxygen Concentration" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20260202121500+0000" />
+                  <value xsi:type="PQ" unit="%" value="36" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09" />
+                  <id root="id-Observation-64efa8c4-f256-4b13-9a95-9f8a7808da38" />
+                  <code code="59408-5" displayName="Oxygen saturation in Arterial blood by Pulse oximetry" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20260202120200+0000" />
+                  <value xsi:type="PQ" unit="%" value="95" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09" />
+                  <id root="id-Observation-7c9c6ca2-404f-4c4e-82db-766725632c7f" />
+                  <code code="8867-4" displayName="Heart rate" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20260202120200+0000" />
+                  <value xsi:type="PQ" unit="/min" value="80" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09" />
+                  <id root="id-Observation-81c43358-375a-41c6-a2a6-47831fcb0c5f" />
+                  <code code="8462-4" displayName="Diastolic blood pressure" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20260202120200+0000" />
+                  <value xsi:type="PQ" unit="mm[Hg]" value="88" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09" />
+                  <id root="id-Observation-bedd2a35-9553-4ea2-92c7-c2e84074a5fe" />
+                  <code code="8480-6" displayName="Systolic blood pressure" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20260202120200+0000" />
+                  <value xsi:type="PQ" unit="mm[Hg]" value="145" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09" />
+                  <id root="id-Observation-fc218df0-f47c-4594-83da-11251f9d1407" />
+                  <code code="8302-2" displayName="Body height" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20260202120200+0000" />
+                  <value xsi:type="PQ" unit="cm" value="177" />
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.17" extension="2015-08-01" />
+          <templateId root="2.16.840.1.113883.10.20.22.2.17" />
+          <code code="29762-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Social History</title>
+          <text>
+            <paragraph>
+              <content ID="smoking">Smoking Status: Current every day smoker</content>
+              <br />
+              <content ID="sex">Sex: Female (248152002)</content>
+              <br />
+              <content ID="pregnancy">Pregnancy Status: Not Pregnant</content>
+              <br />
+              <content ID="occupation">Basic Occupation: Janitors and Cleaners (37-2011.00.028742)</content>
+              <br />
+              <content ID="occupationIndustry">Basic Occupation Industry: Building cleaning services
+                (561720.002294)</content>
+              <br />
+              <content ID="hunger1">Hunger Vital Sign [HVS]: 2</content>
+              <br />
+              <content ID="hunger2">Within the past 12 months we worried whether our food would run
+                out before we got money to buy more: Often true</content>
+              <br />
+              <content ID="hunger3">Within the past 12 months the food we bought just didn't last
+                and we didn't have money to get more: Often true</content>
+              <br />
+              <content ID="tribal">Tribal Affiliation: Coquille Indian Tribe</content>
+              <br />
+              <content ID="nutrition">Nutrition impaired due to limited access to healthful foods</content>
+            </paragraph>
+          </text>
+          <!-- Smoking Status -->
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <!-- C-CDA R1.1 templateId (no extension) -->
+              <templateId root="2.16.840.1.113883.10.20.22.4.78" />
+              <!-- C-CDA R2.1 templateId (with extension) -->
+              <templateId root="2.16.840.1.113883.10.20.22.4.78" extension="2014-06-09" />
+              <id root="id-Observation-smoking-001" />
+              <code code="72166-2" displayName="Tobacco smoking status" codeSystem="2.16.840.1.113883.6.1" />
+              <text>
+                <reference value="#smoking" />
+              </text>
+              <statusCode code="completed" />
+              <effectiveTime value="20150622" />
+              <value xsi:type="CD" code="449868002" displayName="Current every day smoker" codeSystem="2.16.840.1.113883.6.96" />
+            </observation>
+          </entry>
+          <!-- Sex Observation (code and value both SNOMED 248152002) -->
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.507"/>
+              <templateId root="2.16.840.1.113883.10.20.22.4.507" extension="2023-06-28"/>
+              <id root="sex-1"/>
+              <code code="46098-0" displayName="Sex" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+              <statusCode code="completed"/>
+              <effectiveTime value="19700501"/>
+              <value xsi:type="CD" code="248152002" displayName="Female" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+            </observation>
+          </entry>
+          <!-- Pregnancy Status -->
+          <entry>
+            <observation classCode="OBS" moodCode="EVN" nullFlavor="UNK">
+              <templateId root="2.16.840.1.113883.10.20.22.4.38" extension="2014-06-09" />
+              <id root="id-Observation-pregnancy-001" />
+              <code code="60001007" displayName="Not Pregnant" codeSystem="2.16.840.1.113883.6.96" />
+              <text>
+                <reference value="#pregnancy" />
+              </text>
+              <statusCode code="completed" />
+              <effectiveTime value="20150622" />
+              <value xsi:type="CD" code="60001007" displayName="Not Pregnant" codeSystem="2.16.840.1.113883.6.96" />
+            </observation>
+          </entry>
+          <!-- Pregnancy Status -->
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.15.3.8"/>
+              <id root="id-Observation-pregnancy-001"/>
+              <code code="ASSERTION" codeSystem="2.16.840.1.113883.5.4"/>
+              <statusCode code="completed"/>
+              <effectiveTime>
+                <low value="20150622"/>
+              </effectiveTime>
+              <value xsi:type="CD" code="60001007" displayName="Not Pregnant" codeSystem="2.16.840.1.113883.6.96"/>
+            </observation>
+          </entry>
+          <!-- ========================= -->
+          <!-- Basic Occupation + Industry -->
+          <!-- ========================= -->
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <!-- Basic Occupation -->
+              <templateId root="2.16.840.1.113883.10.20.22.4.503" extension="2023-05-01"/>
+              <id root="occupation-1"/>
+              <code code="11341-5" codeSystem="2.16.840.1.113883.6.1" displayName="History of occupation"/>
+              <statusCode code="completed"/>
+              <!-- effectiveTime as interval with low (required) -->
+              <effectiveTime>
+                <low value="20150622"/>
+              </effectiveTime>
+              <value xsi:type="CD" code="37-2011.00.028742" displayName="Janitors and Cleaners" codeSystem="2.16.840.1.114222.4.5.327"/>
+              <!-- ========================= -->
+              <!-- Industry (CHILD) -->
+              <!-- ========================= -->
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.504" extension="2023-05-01"/>
+                  <id root="industry-1"/>
+                  <code code="86188-0" codeSystem="2.16.840.1.113883.6.1" displayName="History of occupation industry"/>
+                  <statusCode code="completed"/>
+                  <effectiveTime>
+                    <low value="20150622"/>
+                  </effectiveTime>
+                  <value xsi:type="CD" code="561720.002294" displayName="Building cleaning services" codeSystem="2.16.840.1.114222.4.5.327"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <!-- ========================= -->
+          <!-- SDOH: Hunger Vital Signs -->
+          <!-- ========================= -->
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <!-- Assessment Scale Observation -->
+              <templateId root="2.16.840.1.113883.10.20.22.4.69" extension="2022-06-01"/>
+              <templateId root="2.16.840.1.113883.10.20.22.4.69"/>
+              <id root="id-Observation-hunger1-001"/>
+              <code code="88121-9" codeSystem="2.16.840.1.113883.6.1" displayName="Hunger Vital Signs"/>
+              <text>
+                <reference value="#hunger1"/>
+              </text>
+              <statusCode code="completed"/>
+              <effectiveTime value="20150622"/>
+              <!-- TOTAL SCORE -->
+              <value xsi:type="INT" value="2"/>
+              <!-- QUESTION 1 -->
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.86" extension="2022-06-01"/>
+                  <templateId root="2.16.840.1.113883.10.20.22.4.86"/>
+                  <id root="id-Observation-hunger2-001"/>
+                  <code code="88122-7" codeSystem="2.16.840.1.113883.6.1" displayName="Food worry"/>
+                  <text>
+                    <reference value="#hunger2"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20150622"/>
+                  <value xsi:type="CD" code="LA28397-0" codeSystem="2.16.840.1.113883.6.1" displayName="Often true"/>
+                </observation>
+              </entryRelationship>
+              <!-- QUESTION 2 -->
+              <entryRelationship typeCode="COMP">
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.86" extension="2022-06-01"/>
+                  <templateId root="2.16.840.1.113883.10.20.22.4.86"/>
+                  <id root="id-Observation-hunger3-001"/>
+                  <code code="88123-5" codeSystem="2.16.840.1.113883.6.1" displayName="Food didn't last"/>
+                  <text>
+                    <reference value="#hunger3"/>
+                  </text>
+                  <statusCode code="completed"/>
+                  <effectiveTime value="20150622"/>
+                  <value xsi:type="CD" code="LA28397-0" codeSystem="2.16.840.1.113883.6.1" displayName="Often true"/>
+                </observation>
+              </entryRelationship>
+            </observation>
+          </entry>
+          <!-- Tribal Affiliation Observation -->
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.506" extension="2023-05-01"/>
+              <id root="tribal-1"/>
+              <code code="95370-3" displayName="Tribal affiliation" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+              <statusCode code="completed"/>
+              <effectiveTime value="20150622"/>
+              <value xsi:type="CD" code="65" displayName="Coquille Indian Tribe" codeSystem="2.16.840.1.113883.5.140" codeSystemName="TribalEntityUS"/>
+            </observation>
+          </entry>
+          <!-- Nutrition impaired -->
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.38" extension="2014-06-09" />
+              <id root="id-Observation-nutrition-001" />
+              <code code="445281000124101" displayName="Nutrition impaired due to limited access to healthful foods" codeSystem="2.16.840.1.113883.6.96" />
+              <text>
+                <reference value="#nutrition" />
+              </text>
+              <statusCode code="completed" />
+              <effectiveTime value="20150622" />
+              <value xsi:type="ST">Nutrition impaired due to limited access to healthful foods</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.3.1" extension="2015-08-01" />
+          <code code="30954-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Results</title>
+          <text>
+            <paragraph>Results (2 items)</paragraph>
+          </text>
+          <entry>
+            <organizer classCode="CLUSTER" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.1" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.1" extension="2015-08-01" />
+              <id root="id-DiagnosticReport-64e3afc8-aee0-49de-8638-bd587d2daff0" />
+              <code code="24357-6" displayName="Urinalysis macro (dipstick) panel" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+              <statusCode code="completed" />
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" extension="2015-08-01" />
+                  <id root="id-Observation-1dcca23355272056f04fe8bf20edfce0" />
+                  <code code="5803-2" displayName="pH of Urine by Test strip" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20150622100000+0000" />
+                  <value xsi:type="PQ" unit="[pH]" value="5" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" extension="2015-08-01" />
+                  <id root="id-Observation-3c59dc048e8850243be8079a5c74d079" />
+                  <code code="5797-6" displayName="Ketones [Mass/Volume] in urine by Test strip" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20150622100000+0000" />
+                  <value xsi:type="ST">Negative</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" extension="2015-08-01" />
+                  <id root="id-Observation-6f4922f45568161a8cdf4ad2299f6d23" />
+                  <code code="5811-5" displayName="Specific gravity of Urine by Test strip" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20150622100000+0000" />
+                  <value xsi:type="PQ" value="1.015" unit="1"/>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" extension="2015-08-01" />
+                  <id root="id-Observation-98f13708210194c475687be6106a3b84" />
+                  <code code="5792-7" displayName="Glucose [Mass/volume] in urine by Test strip" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20150622100000+0000" />
+                  <value xsi:type="PQ" unit="mg/dL" value="50" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" extension="2015-08-01" />
+                  <id root="id-Observation-9b74c9897bac770ffc029102a200c5de" />
+                  <code code="5767-9" displayName="Appearance of Urine" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20150622100000+0000" />
+                  <value xsi:type="ST">CLEAR</value>
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" extension="2015-08-01" />
+                  <id root="id-Observation-b6d767d2f8ed5d21a44b0e5886680cb9" />
+                  <code code="5804-0" displayName="Protein [Mass/Volume] in urine by Test strip" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20150622100000+0000" />
+                  <value xsi:type="PQ" unit="mg/dL" value="100" />
+                </observation>
+              </component>
+              <component>
+                <observation classCode="OBS" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.2" extension="2015-08-01" />
+                  <id root="id-Observation-e4d909c290d0fb1ca068ffaddf22cbd0" />
+                  <code code="5778-6" displayName="Color of Urine" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <statusCode code="completed" />
+                  <effectiveTime value="20150622100000+0000" />
+                  <value xsi:type="ST">YELLOW</value>
+                </observation>
+              </component>
+            </organizer>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.27" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.27" extension="2014-06-09" />
+              <id root="id-Observation-37693cfc748049e45d87b8c7d8b9aacd" />
+              <code code="44975-1" displayName="Q-T interval {EKG lead}" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+              <statusCode code="completed" />
+              <effectiveTime value="20150622100000+0000" />
+              <value xsi:type="PQ" value="0.4" unit="s"/>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.7.1" extension="2014-06-09" />
+          <code code="47519-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Procedures</title>
+          <text>
+            <paragraph>Procedures (2 items)</paragraph>
+          </text>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.14" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.14" extension="2014-06-09" />
+              <id root="id-Procedure-5bfaad976636b9d3317f1fc3ed15b4ba" />
+              <code code="56251003" displayName="Nebulizer therapy" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+              <statusCode code="completed" />
+              <effectiveTime value="20110622143000+0000" />
+              <targetSiteCode code="82094008" displayName="Lower respiratory tract structure" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+            </procedure>
+          </entry>
+          <entry>
+            <procedure classCode="PROC" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.14"/>
+              <templateId root="2.16.840.1.113883.10.20.22.4.14" extension="2014-06-09"/>
+              <id root="id-Procedure-8e296a067a37563370ded05f5a3bf3ec"/>
+              <code code="175135009" displayName="Introduction of cardiac pacemaker system via vein" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+              <statusCode code="completed"/>
+              <effectiveTime value="20111005143000+0000"/>
+              <targetSiteCode code="9454009" displayName="Structure of subclavian vein" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+              <participant typeCode="DEV">
+                <participantRole classCode="MANU">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.37"/>
+                  <id root="2.16.840.1.113883.3.3719" extension="(01)00643169007222(17)160128(21)BLC200461H" assigningAuthorityName="FDA"/>
+                  <playingDevice>
+                    <code code="704708004" displayName="Cardiac resynchronization therapy implantable pacemaker" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                  </playingDevice>
+                  <scopingEntity>
+                    <id root="2.16.840.1.113883.3.3719"/>
+                    <desc>FDA</desc>
+                  </scopingEntity>
+                </participantRole>
+              </participant>
+            </procedure>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.10" />
+          <templateId root="2.16.840.1.113883.10.20.22.2.10" extension="2014-06-09" />
+          <code code="18776-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Plan of Treatment</title>
+          <text>
+            <paragraph>Appointment id-Appointment-efdb44d1-9587-4bed-af90-d929d1afb830 on 2015-07-01
+              | CarePlan id-CarePlan-e147c637-8a89-4c62-ad0b-dedd977948c8: Plan of Treatment</paragraph>
+          </text>
+          <entry>
+            <procedure classCode="PROC" moodCode="RQO">
+              <templateId root="2.16.840.1.113883.10.20.22.4.41" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.41" extension="2014-06-09" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.41" extension="2022-06-01" />
+              <id root="id-ServiceRequest-1525a5dc-f240-47a2-94b0-fa392a695281" />
+              <code code="310449005" displayName="Referral to service" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+              <statusCode code="active" />
+              <effectiveTime value="20150622" />
+            </procedure>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="RQO">
+              <templateId root="2.16.840.1.113883.10.20.22.4.44" />
+              <id root="id-ServiceRequest-40079443-d035-4464-95c5-f89dbcac9add" />
+              <code code="11524-6" displayName="EKG study" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+              <statusCode code="active" />
+              <effectiveTime value="20150623" />
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="RQO">
+              <templateId root="2.16.840.1.113883.10.20.22.4.44" />
+              <id root="id-ServiceRequest-5279bbab-815a-4f69-8f63-1f27c3946ca7" />
+              <code code="42272-5" displayName="XR Chest PA and Lateral" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+              <statusCode code="active" />
+              <effectiveTime value="20150623" />
+            </observation>
+          </entry>
+          <entry>
+            <procedure classCode="PROC" moodCode="RQO">
+              <templateId root="2.16.840.1.113883.10.20.22.4.41" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.41" extension="2014-06-09" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.41" extension="2022-06-01" />
+              <id root="id-ServiceRequest-66ed4bfa-d0e2-4dd7-a5c1-ffa4c23363fb" />
+              <code code="467771000124109" displayName="Assistance with application for food pantry program" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+              <statusCode code="active" />
+              <effectiveTime value="20150622" />
+            </procedure>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="RQO">
+              <templateId root="2.16.840.1.113883.10.20.22.4.44" />
+              <id root="id-ServiceRequest-6bc594a7-fe9f-4454-9511-2c15b7e400dd" />
+              <code code="24357-6" displayName="Urinalysis macro (dipstick) panel" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+              <statusCode code="active" />
+              <effectiveTime value="20150629" />
+            </observation>
+          </entry>
+          <entry>
+            <procedure classCode="PROC" moodCode="RQO">
+              <templateId root="2.16.840.1.113883.10.20.22.4.41" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.41" extension="2014-06-09" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.41" extension="2022-06-01" />
+              <id root="id-ServiceRequest-de0bb7b9-5e33-4c31-8cc4-838ed03fc0cd" />
+              <code code="3457005" displayName="Patient referral" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+              <statusCode code="active" />
+              <effectiveTime value="20150622" />
+            </procedure>
+          </entry>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" extension="2014-06-09" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" />
+              <id root="id-MedicationRequest-996ce588-713a-472c-9108-b860ab0f0abb" />
+              <statusCode code="active" />
+              <effectiveTime xsi:type="IVL_TS">
+                <low value="20150622" />
+                <high value="20150623" />
+              </effectiveTime>
+              <effectiveTime xsi:type="PIVL_TS" institutionSpecified="true" operator="A">
+                <period value="1" unit="d" />
+              </effectiveTime>
+              <doseQuantity value="300" unit="mg" />
+              <consumable typeCode="CSM">
+                <manufacturedProduct classCode="MANU">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" extension="2014-06-09" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" />
+                  <manufacturedMaterial>
+                    <code code="197446" displayName="carisoprodol 350 MG Oral Tablet" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" />
+                  </manufacturedMaterial>
+                </manufacturedProduct>
+              </consumable>
+              <author>
+                <templateId root="2.16.840.1.113883.10.20.22.4.119" />
+                <time value="20150622" />
+                <assignedAuthor>
+                  <id root="id-Practitioner-a87ff679a2f3e71d9181a67b7542122c" />
+                  <addr use="WP">
+                    <streetAddressLine>2472, Rocky place,</streetAddressLine>
+                    <city>Beaverton</city>
+                    <state>OR</state>
+                    <postalCode>97006</postalCode>
+                  </addr>
+                  <telecom use="MC" value="tel:+1(555)-555-1002" />
+                  <telecom use="WP" value="mailto:wellformed1@ett.healthit.gov" />
+                  <assignedPerson>
+                    <name>
+                      <prefix>DR</prefix>
+                      <family>Davis</family>
+                      <given>Albert</given>
+                    </name>
+                  </assignedPerson>
+                </assignedAuthor>
+              </author>
+            </substanceAdministration>
+          </entry>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" extension="2014-06-09" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" />
+              <id root="id-MedicationRequest-b8727981b7f3d46b51d5b6770632e453" />
+              <statusCode code="completed" />
+              <effectiveTime xsi:type="IVL_TS">
+                <low value="20150622" />
+                <high value="20150630" />
+              </effectiveTime>
+              <effectiveTime xsi:type="PIVL_TS" institutionSpecified="true" operator="A">
+                <period value="1" unit="d" />
+              </effectiveTime>
+              <doseQuantity value="6" unit="1" />
+              <consumable typeCode="CSM">
+                <manufacturedProduct classCode="MANU">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" extension="2014-06-09" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" />
+                  <manufacturedMaterial>
+                    <code code="309090" displayName="ceftriaxone 100 MG/ML Injectable Solution" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" />
+                  </manufacturedMaterial>
+                </manufacturedProduct>
+              </consumable>
+            </substanceAdministration>
+          </entry>
+          <entry>
+            <substanceAdministration classCode="SBADM" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" extension="2014-06-09" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.16" />
+              <id root="id-MedicationRequest-f91f4d061c663e30e058cb62bd7e4ec5" />
+              <statusCode code="active" />
+              <effectiveTime xsi:type="IVL_TS">
+                <low value="20150622" />
+                <high value="20150622" />
+              </effectiveTime>
+              <doseQuantity value="1" unit="1" />
+              <consumable typeCode="CSM">
+                <manufacturedProduct classCode="MANU">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" extension="2014-06-09" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.23" />
+                  <manufacturedMaterial>
+                    <code code="209459" displayName="Tylenol 500 MG Oral Tablet" codeSystem="2.16.840.1.113883.6.88" codeSystemName="RxNorm" />
+                  </manufacturedMaterial>
+                </manufacturedProduct>
+              </consumable>
+            </substanceAdministration>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.22.1" extension="2015-08-01" />
+          <code code="46240-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Encounters</title>
+          <text>
+            <paragraph>Encounters (1 item)</paragraph>
+          </text>
+          <entry>
+            <encounter classCode="ENC" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.49" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.49" extension="2015-08-01" />
+              <id root="id-Encounter-8e296a067a37563370ded05f5a3bf3ec" />
+              <code code="99202" displayName="New patient office or other outpatient visit, 15-29 minutes" codeSystem="2.16.840.1.113883.6.12" codeSystemName="Current Procedural Terminology (CPT)" />
+              <effectiveTime>
+                <low value="20150622" />
+                <high value="20150622" />
+              </effectiveTime>
+              <participant typeCode="LOC">
+                <participantRole classCode="SDLOC">
+                  <code code="HOSP" displayName="Hospital" codeSystem="2.16.840.1.113883.5.111" codeSystemName="RoleCode" />
+                </participantRole>
+              </participant>
+              <entryRelationship typeCode="REFR">
+                <act classCode="ACT" moodCode="EVN">
+                  <templateId root="2.16.840.1.113883.10.20.22.4.49" extension="2015-08-01" />
+                  <templateId root="2.16.840.1.113883.10.20.22.4.49" />
+                  <code code="29308-4" displayName="Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                  <entryRelationship typeCode="SUBJ">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01" />
+                      <templateId root="2.16.840.1.113883.10.20.22.4.4" />
+                      <id root="id-Condition-b66b8c406485c7de80af2a600e2c612d" />
+                      <code code="282291009" displayName="Diagnosis interpretation" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                        <translation code="29308-4" displayName="Diagnosis" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+                      </code>
+                      <statusCode code="completed" />
+                      <effectiveTime>
+                        <low value="20150622" />
+                      </effectiveTime>
+                      <value xsi:type="CD" code="386661006" displayName="Fever (finding)" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+                    </observation>
+                  </entryRelationship>
+                </act>
+              </entryRelationship>
+            </encounter>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <!-- Payers Section (V3) -->
+          <templateId root="2.16.840.1.113883.10.20.22.2.18" extension="2015-08-01"/>
+          <templateId root="2.16.840.1.113883.10.20.22.2.18"/>
+          <code code="48768-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="PAYERS"/>
+          <title>INSURANCE PROVIDERS</title>
+          <text>
+            <table border="1" width="100%">
+              <thead>
+                <tr>
+                  <th>Payer Name</th>
+                  <th>Coverage Type</th>
+                  <th>Member ID</th>
+                  <th>Subscriber ID</th>
+                  <th>Relationship</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Example Payer Organization</td>
+                  <td>72 (Source of Payment Typology)</td>
+                  <td>88800933502</td>
+                  <td>888009335</td>
+                  <td>Family dependent</td>
+                </tr>
+              </tbody>
+            </table>
+          </text>
+          <entry typeCode="DRIV">
+            <act classCode="ACT" moodCode="EVN">
+              <!-- Coverage Activity (V3) -->
+              <templateId root="2.16.840.1.113883.10.20.22.4.60" extension="2015-08-01"/>
+              <templateId root="2.16.840.1.113883.10.20.22.4.60" />
+              <id root="1fe2cdd0-7aad-11db-9fe1-0800200c9a66"/>
+              <code code="48768-6" codeSystem="2.16.840.1.113883.6.1" displayName="Payment sources"/>
+              <statusCode code="completed"/>
+              <!-- USCDI v3: Coverage Status/Check Date -->
+              <effectiveTime value="20150101"/>
+
+              <entryRelationship typeCode="COMP">
+                <act classCode="ACT" moodCode="EVN">
+                  <!-- Policy Activity (V4/USCDI v3 compliant) -->
+                  <templateId root="2.16.840.1.113883.10.20.22.4.61" extension="2023-05-01"/>
+                  <id root="3e676a50-7aac-11db-9fe1-0800200c9a66"/>
+                  <!-- USCDI v3: Coverage Type -->
+                  <code code="72" displayName="Source of Payment Typology" codeSystem="2.16.840.1.113883.3.221.5"/>
+                  <statusCode code="completed"/>
+
+                  <!-- Payer Information -->
+                  <performer typeCode="PRF">
+                    <templateId root="2.16.840.1.113883.10.20.22.4.87"/>
+                    <assignedEntity>
+                      <!-- Payer ID (NAIC) -->
+                      <id root="2.16.840.1.113883.6.300" extension="NAIC_ID_HERE"/>
+                      <representedOrganization>
+                        <name>Example Payer Organization</name>
+                        <telecom value="tel:(555)555-1515" use="WP"/>
+                        <addr use="WP">
+                          <streetAddressLine>1234 Insurance Road</streetAddressLine>
+                          <city>Blue Bell</city>
+                          <state>MA</state>
+                          <postalCode>XXXXX</postalCode>
+                          <country>US</country>
+                        </addr>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </performer>
+
+                  <!-- USCDI v3: Member Identifier (Covered Party) -->
+                  <participant typeCode="COV">
+                    <templateId root="2.16.840.1.113883.10.20.22.4.89"/>
+                    <participantRole classCode="PAT">
+                      <id root="2.16.840.1.113883.19" extension="88800933502"/>
+                      <!-- USCDI v3: Relationship to Subscriber -->
+                      <code code="FAMDEP" codeSystem="2.16.840.1.113883.5.111" displayName="Family dependent"/>
+                    </participantRole>
+                  </participant>
+
+                  <!-- USCDI v3: Subscriber Identifier -->
+                  <participant typeCode="HLD">
+                    <templateId root="2.16.840.1.113883.10.20.22.4.90"/>
+                    <participantRole>
+                      <id root="2.16.840.1.113883.19" extension="888009335"/>
+                      <addr nullFlavor="UNK"/>
+                    </participantRole>
+                  </participant>
+
+                  <!-- USCDI v3: Group Identifier -->
+                  <entryRelationship typeCode="REFR">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <templateId root="2.16.840.1.113883.10.20.22.4.509" extension="2023-05-01"/>
+                      <code code="69170-9" codeSystem="2.16.840.1.113883.6.1" displayName="Group Policy Number"/>
+                      <value xsi:type="ST">Acme Gold Plan</value>
+                    </observation>
+                  </entryRelationship>
+
+                </act>
+              </entryRelationship>
+            </act>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.14"/>
+          <templateId root="2.16.840.1.113883.10.20.22.2.14" extension="2014-06-09"/>
+          <code code="47420-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Functional status assessment note"/>
+          <title>Functional Status</title>
+          <text>
+            <paragraph>Functional Status (2 items)</paragraph>
+          </text>
+
+          <!-- Functional Status Observation -->
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.67"/>
+              <templateId root="2.16.840.1.113883.10.20.22.4.67" extension="2014-06-09"/>
+              <id root="functional-1"/>
+              <code code="54522-8" displayName="Functional status" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+              <statusCode code="completed"/>
+              <effectiveTime>
+                <low value="20150622100000+0000"/>
+              </effectiveTime>
+              <value xsi:type="CD" code="105504002" displayName="Dependence on walking stick" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+            </observation>
+          </entry>
+
+          <!-- Disability Status Observation -->
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.505"/>
+              <templateId root="2.16.840.1.113883.10.20.22.4.505" extension="2023-05-01"/>
+              <id root="disability-1"/>
+              <code code="89571-4" displayName="Disability Status [CUBS]" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+              <statusCode code="completed"/>
+              <effectiveTime value="20150622100000+0000"/>
+              <value xsi:type="CD" code="LA29243-5" displayName="I'm Vulnerable - I sometimes or periodically have acute or chronic symptoms affecting housing, employment, social interactions, etc." codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+            </observation>
+          </entry>
+
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.60" />
+          <code code="61146-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Goals</title>
+          <text>
+            <paragraph>Goals (3 items)</paragraph>
+          </text>
+          <entry>
+            <observation classCode="OBS" moodCode="GOL">
+              <templateId root="2.16.840.1.113883.10.20.22.4.121" />
+              <id root="id-Goal-b29545e6-2fce-4a3f-b3bd-6fe6890b6bb1" />
+              <code code="58144-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Resident&apos;s overall goal established during assessment process" />
+              <statusCode code="active" />
+              <effectiveTime />
+              <value xsi:type="ST">Need to gain more energy to do regular activities</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="GOL">
+              <templateId root="2.16.840.1.113883.10.20.22.4.121" />
+              <id root="id-Goal-b4d4bfb4-151b-46e0-83f3-e900e525a6c5" />
+              <code code="58144-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Resident&apos;s overall goal established during assessment process" />
+              <statusCode code="active" />
+              <effectiveTime />
+              <value xsi:type="ST">Get rid of intermittent fever that is occurring every few weeks</value>
+            </observation>
+          </entry>
+          <entry>
+            <observation classCode="OBS" moodCode="GOL">
+              <templateId root="2.16.840.1.113883.10.20.22.4.121" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.121" extension="2022-06-01" />
+              <id extension="3241" root="1.2.840.114350.1.13.6289.1.7.2.737179" />
+              <code code="8689-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="History of Social function" />
+              <statusCode code="active" />
+              <effectiveTime />
+              <value xsi:type="CD" code="161036002" displayName="Housing adequate" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+            </observation>
+          </entry>
+        </section>
+      </component>
+
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.58" extension="2015-08-01"/>
+          <templateId root="2.16.840.1.113883.10.20.22.2.58" />
+          <code code="75310-3" codeSystem="2.16.840.1.113883.6.1" displayName="Health Concerns"/>
+          <title>Health Concerns</title>
+          <text>
+            <paragraph>Health Concerns (1 item)</paragraph>
+          </text>
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+
+              <!-- Health Concern Template -->
+              <templateId root="2.16.840.1.113883.10.20.22.4.132" extension="2015-08-01"/>
+              <templateId root="2.16.840.1.113883.10.20.22.4.132"/>
+
+              <id root="id-HealthConcern-1"/>
+
+              <code code="75310-3" codeSystem="2.16.840.1.113883.6.1" displayName="Health Concern"/>
+
+              <statusCode code="active"/>
+
+              <effectiveTime>
+                <low value="20150622"/>
+              </effectiveTime>
+              <!-- ========================= -->
+              <!-- LINKED PROBLEM -->
+              <!-- ========================= -->
+              <entryRelationship typeCode="SUBJ">
+                <observation classCode="OBS" moodCode="EVN">
+                  <!-- Problem Observation Template -->
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4" extension="2015-08-01"/>
+                  <templateId root="2.16.840.1.113883.10.20.22.4.4"/>
+                  <!-- SAME ID AS PROBLEM (recommended for linking) -->
+                  <id root="b779c64d-16ec-4481-a909-3e214a36258e"/>
+                  <code code="55607006" codeSystem="2.16.840.1.113883.6.96" displayName="Problem">
+                    <translation code="75323-6" codeSystem="2.16.840.1.113883.6.1" displayName="Condition"/>
+                  </code>
+                  <statusCode code="completed"/>
+                  <effectiveTime>
+                    <low value="20150622"/>
+                  </effectiveTime>
+                  <!-- ACTUAL CONDITION -->
+                  <value xsi:type="CD" code="733423003" codeSystem="2.16.840.1.113883.6.96" displayName="Food insecurity (finding)"/>
+                </observation>
+              </entryRelationship>
+            </act>
+          </entry>
+        </section>
+      </component>
+
+
+
+
+      <component>
+        <section>
+          <templateId root="1.3.6.1.4.1.19376.1.5.3.1.3.1" extension="2014-06-09" />
+          <templateId root="1.3.6.1.4.1.19376.1.5.3.1.3.1" />
+          <code code="42349-1" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Reason for Referral</title>
+          <text>
+            <paragraph>Reason for referral</paragraph>
+          </text>
+          <entry>
+            <act classCode="PCPR" moodCode="INT">
+              <templateId root="2.16.840.1.113883.10.20.22.4.140" />
+              <id root="id-ServiceRequest-de0bb7b9-5e33-4c31-8cc4-838ed03fc0cd" />
+              <code code="3457005" displayName="Patient referral" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+              <statusCode code="active" />
+              <effectiveTime value="20150622" />
+              <priorityCode code="A" codeSystem="2.16.840.1.113883.5.7" codeSystemName="ActPriority" displayName="ASAP" />
+              <author>
+                <templateId root="2.16.840.1.113883.10.20.22.4.119" />
+                <time value="20150622" />
+                <assignedAuthor>
+                  <id root="id-Practitioner-a87ff679a2f3e71d9181a67b7542122c" />
+                  <addr use="WP">
+                    <streetAddressLine>2472, Rocky place,</streetAddressLine>
+                    <city>Beaverton</city>
+                    <state>OR</state>
+                    <postalCode>97006</postalCode>
+                  </addr>
+                  <telecom use="MC" value="tel:+1(555)-555-1002" />
+                  <telecom use="WP" value="mailto:wellformed1@ett.healthit.gov" />
+                  <assignedPerson>
+                    <name>
+                      <prefix>DR</prefix>
+                      <family>Davis</family>
+                      <given>Albert</given>
+                    </name>
+                  </assignedPerson>
+                </assignedAuthor>
+              </author>
+            </act>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.56" extension="2015-08-01" />
+          <code code="10190-7" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" />
+          <title>Mental Status</title>
+          <text>
+            <paragraph>Mental Status (1 item)</paragraph>
+          </text>
+          <entry>
+            <observation classCode="OBS" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.13" />
+              <templateId root="2.16.840.1.113883.10.20.22.4.13" extension="2014-06-09" />
+              <id root="id-Observation-6ea9ab1baa0efb9e19094440c317e21b" />
+              <code code="48167000" displayName="Amnesia" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" />
+              <statusCode code="completed" />
+              <effectiveTime value="20050501100000+0000" />
+              <value xsi:type="ST">Amnesia</value>
+            </observation>
+          </entry>
+        </section>
+      </component>
+      <component>
+        <section>
+          <templateId root="2.16.840.1.113883.10.20.22.2.65" extension="2016-11-01" />
+          <code code="11488-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Consult note" />
+          <title>Consultation Notes</title>
+
+          <text>
+            <table border="1" width="100%">
+              <thead>
+                <tr>
+                  <th>Note Type</th>
+                  <th>Note Text</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr ID="progress-note-1">
+                  <td>Progress Note (11506-3)</td>
+                  <td>Ms Alice Newman seems to be developing high fever and hence we recommend her
+                    to get admitted to a nearby hospital using the provided referral.</td>
+                </tr>
+                <tr ID="assessment-note-1">
+                  <td>Assessment Note (51848-0)</td>
+                  <td>The patient was found to have fever and Dr Davis is suspecting Anemia based
+                    on the patient history. So Dr Davis asked the patient to closely monitor the
+                    temperature and blood pressure and get admitted to Community Health Hospitals
+                    if the fever does not subside within a day.</td>
+                </tr>
+                <tr ID="procedure-note-1">
+                  <td>Procedure Note (28570-0)</td>
+                  <td>Dr Albert Davis examined Ms Alice Newman and found that the pacemaker is
+                    operating properly and the breathlessness is due to high fever and anxiety.</td>
+                </tr>
+                <tr ID="lab-narrative-1">
+                  <td>Laboratory Report (11502-2)</td>
+                  <td>Ms Alice Newman was tested for the Urinanalysis macro panel and the results
+                    have been found to be normal.</td>
+                </tr>
+              </tbody>
+            </table>
+          </text>
+
+          <!-- Progress Note (11506-3) -->
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.202" extension="2016-11-01" />
+              <code code="34109-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Note">
+                <translation code="11506-3" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Progress note" />
+              </code>
+              <text>
+                <reference value="#progress-note-1" />
+              </text>
+              <statusCode code="completed" />
+              <effectiveTime value="20150622100000+0000" />
+              <!-- Author with representedOrganization -->
+              <author>
+                <templateId root="2.16.840.1.113883.10.20.22.4.119" />
+                <time value="20150622" />
+                <assignedAuthor>
+                  <id root="id-Practitioner-a87ff679a2f3e71d9181a67b7542122c" />
+                  <addr use="WP">
+                    <streetAddressLine>2472, Rocky place,</streetAddressLine>
+                    <city>Beaverton</city>
+                    <state>OR</state>
+                    <postalCode>97006</postalCode>
+                  </addr>
+                  <telecom use="MC" value="tel:+1(555)-555-1002" />
+                  <telecom use="WP" value="mailto:wellformed1@ett.healthit.gov" />
+                  <assignedPerson>
+                    <name>
+                      <prefix>DR</prefix>
+                      <family>Davis</family>
+                      <given>Albert</given>
+                    </name>
+                  </assignedPerson>
+                  <representedOrganization>
+                    <id root="id-Organization-b8c37e33defde51cf91e1e03e51657da" />
+                    <name>Neighborhood Physicians Practice</name>
+                  </representedOrganization>
+                </assignedAuthor>
+              </author>
+            </act>
+          </entry>
+
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.202" extension="2016-11-01" />
+              <code code="34109-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Note">
+                <translation code="11502-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Laboratory report" />
+              </code>
+              <text>
+                <reference value="#lab-narrative-1" />
+              </text>
+              <statusCode code="completed" />
+              <effectiveTime value="20150622100000+0000" />
+              <author>
+                <templateId root="2.16.840.1.113883.10.20.22.4.119" />
+                <time value="20150622" />
+                <assignedAuthor>
+                  <id root="id-Practitioner-a87ff679a2f3e71d9181a67b7542122c" />
+                  <addr use="WP">
+                    <streetAddressLine>2472, Rocky place,</streetAddressLine>
+                    <city>Beaverton</city>
+                    <state>OR</state>
+                    <postalCode>97006</postalCode>
+                  </addr>
+                  <telecom use="MC" value="tel:+1(555)-555-1002" />
+                  <telecom use="WP" value="mailto:wellformed1@ett.healthit.gov" />
+                  <assignedPerson>
+                    <name>
+                      <prefix>DR</prefix>
+                      <family>Davis</family>
+                      <given>Albert</given>
+                    </name>
+                  </assignedPerson>
+                  <representedOrganization>
+                    <id root="id-Organization-b8c37e33defde51cf91e1e03e51657da" />
+                    <name>Neighborhood Physicians Practice</name>
+                  </representedOrganization>
+                </assignedAuthor>
+              </author>
+            </act>
+          </entry>
+
+          <!-- Assessment Note (51848-0) – included for completeness -->
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.202" extension="2016-11-01" />
+              <code code="34109-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Note">
+                <translation code="51848-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Assessment note" />
+              </code>
+              <text>
+                <reference value="#assessment-note-1" />
+              </text>
+              <statusCode code="completed" />
+              <effectiveTime value="20150622100000+0000" />
+              <author>
+                <templateId root="2.16.840.1.113883.10.20.22.4.119" />
+                <time value="20150622" />
+                <assignedAuthor>
+                  <id root="id-Practitioner-a87ff679a2f3e71d9181a67b7542122c" />
+                  <addr use="WP">
+                    <streetAddressLine>2472, Rocky place,</streetAddressLine>
+                    <city>Beaverton</city>
+                    <state>OR</state>
+                    <postalCode>97006</postalCode>
+                  </addr>
+                  <telecom use="MC" value="tel:+1(555)-555-1002" />
+                  <telecom use="WP" value="mailto:wellformed1@ett.healthit.gov" />
+                  <assignedPerson>
+                    <name>
+                      <prefix>DR</prefix>
+                      <family>Davis</family>
+                      <given>Albert</given>
+                    </name>
+                  </assignedPerson>
+                  <representedOrganization>
+                    <id root="id-Organization-b8c37e33defde51cf91e1e03e51657da" />
+                    <name>Neighborhood Physicians Practice</name>
+                  </representedOrganization>
+                </assignedAuthor>
+              </author>
+            </act>
+          </entry>
+
+          <!-- Procedure Note (28570-0) -->
+          <entry>
+            <act classCode="ACT" moodCode="EVN">
+              <templateId root="2.16.840.1.113883.10.20.22.4.202" extension="2016-11-01" />
+              <code code="34109-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Note">
+                <translation code="28570-0" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Procedure note" />
+              </code>
+              <text>
+                <reference value="#procedure-note-1" />
+              </text>
+              <statusCode code="completed" />
+              <effectiveTime value="20150622100000+0000" />
+              <author>
+                <templateId root="2.16.840.1.113883.10.20.22.4.119" />
+                <time value="20150622" />
+                <assignedAuthor>
+                  <id root="id-Practitioner-a87ff679a2f3e71d9181a67b7542122c" />
+                  <addr use="WP">
+                    <streetAddressLine>2472, Rocky place,</streetAddressLine>
+                    <city>Beaverton</city>
+                    <state>OR</state>
+                    <postalCode>97006</postalCode>
+                  </addr>
+                  <telecom use="MC" value="tel:+1(555)-555-1002" />
+                  <telecom use="WP" value="mailto:wellformed1@ett.healthit.gov" />
+                  <assignedPerson>
+                    <name>
+                      <prefix>DR</prefix>
+                      <family>Davis</family>
+                      <given>Albert</given>
+                    </name>
+                  </assignedPerson>
+                  <representedOrganization>
+                    <id root="id-Organization-b8c37e33defde51cf91e1e03e51657da" />
+                    <name>Neighborhood Physicians Practice</name>
+                  </representedOrganization>
+                </assignedAuthor>
+              </author>
+            </act>
+          </entry>
+
+        </section>
+      </component>
+    </structuredBody>
+  </component>
+</ClinicalDocument>
